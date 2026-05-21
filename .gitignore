@@ -1,0 +1,10 @@
+node_modules
+Libro1.xlsx
+dist
+build   
+*.log
+.DS_Store
+.env
+.idea   
+.vscode
+*.iml
